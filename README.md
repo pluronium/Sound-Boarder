@@ -1,6 +1,6 @@
 # Pluronium Sound Boarder (Python)
 
-Desktop sound board app built from the provided development plan using **PySide6**.
+Desktop sound board app.
 
 ## Features in this build
 
