@@ -1,0 +1,16 @@
+{
+  "board_name": "My Sound Board",
+  "background_color": "#1f1f1f",
+  "background_image": null,
+  "sounds": [
+    {
+      "id": "sound_a93faf89",
+      "name": "Smiling Friends - Jeremy 4",
+      "button_label": "Smiling Friends - Jeremy 4",
+      "file_path": "sounds\\uploaded\\5075b9379833415ca360575532f652b3.mp3",
+      "button_color": "#3a7bd5",
+      "image_path": null,
+      "volume": 1.0
+    }
+  ]
+}
